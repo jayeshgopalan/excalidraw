@@ -1,5 +1,5 @@
 app = "excalidraw-jayesh"
-primary_region = "bom"
+primary_region = "sin"
 
 [http_service]
   internal_port = 80
